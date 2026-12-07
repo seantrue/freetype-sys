@@ -124,6 +124,8 @@ pub struct FT_Data {
     pub length: FT_Int,
 }
 
+// Derived PartialEq compares C fn pointers by address; kept for API compatibility.
+#[allow(unpredictable_function_pointer_comparisons)]
 #[repr(C)]
 #[derive(Debug, Hash, PartialEq, Eq)]
 #[allow(missing_copy_implementations)]
@@ -791,6 +793,8 @@ pub struct FT_SizeRec {
     pub internal: FT_Size_Internal,
 }
 
+// Derived PartialEq compares C fn pointers by address; kept for API compatibility.
+#[allow(unpredictable_function_pointer_comparisons)]
 #[repr(C)]
 #[derive(Debug, Hash, PartialEq, Eq)]
 #[allow(missing_copy_implementations)]
@@ -809,6 +813,8 @@ pub struct FT_StreamRec {
     pub limit: *mut c_uchar,
 }
 
+// Derived PartialEq compares C fn pointers by address; kept for API compatibility.
+#[allow(unpredictable_function_pointer_comparisons)]
 #[repr(C)]
 #[derive(Debug, Hash, PartialEq, Eq)]
 #[allow(missing_copy_implementations)]
@@ -875,6 +881,8 @@ pub struct FT_OutlineGlyphRec {
     pub outline: FT_Outline,
 }
 
+// Derived PartialEq compares C fn pointers by address; kept for API compatibility.
+#[allow(unpredictable_function_pointer_comparisons)]
 #[repr(C)]
 #[derive(Debug, Copy, Clone, Hash, PartialEq, Eq)]
 pub struct FT_Outline_Funcs {
@@ -886,6 +894,8 @@ pub struct FT_Outline_Funcs {
     pub delta: FT_Pos,
 }
 
+// Derived PartialEq compares C fn pointers by address; kept for API compatibility.
+#[allow(unpredictable_function_pointer_comparisons)]
 #[repr(C)]
 #[derive(Debug, Hash, PartialEq, Eq)]
 #[allow(missing_copy_implementations)]

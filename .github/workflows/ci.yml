@@ -22,10 +22,8 @@ jobs:
         run: cargo fmt --all --check
 
   test-stable:
-    runs-on: ${{ matrix.os }}
-    strategy:
-      matrix:
-        os: [windows-latest, macos-latest, ubuntu-latest]
+    # Linux only in this fork: no macOS or Windows runners.
+    runs-on: ubuntu-latest
     name: cargo clippy + test
     steps:
       - uses: actions/checkout@v4
